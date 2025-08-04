@@ -1,0 +1,6 @@
+path: dataset/YOLO_Annotations
+train: images
+val: images
+names:
+  0: violence
+  1: non-violence
